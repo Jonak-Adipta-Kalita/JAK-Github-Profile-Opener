@@ -35,7 +35,7 @@ function createUserCard(user) {
                 <ul class="info">
                     <li>${user.followers}<strong>Followers</strong></li>
                     <li>${user.following}<strong>Following</strong></li>
-                    <li>${user.public_repos}<strong>Repos</strong></li>
+                    <li>${user.public_repos}<strong>Repositories</strong></li>
                 </ul>
 
                 <div id="repos"></div>
